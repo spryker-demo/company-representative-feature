@@ -5,9 +5,9 @@
     "license": "proprietary",
     "require": {
         "php": ">=8.0",
-        "spryker-demo/company-representative": "*",
-        "spryker-demo/company-representative-gui": "*",
-        "spryker-demo/company-representative-widget": "*"
+        "spryker-demo/company-representative": "^1.0.0",
+        "spryker-demo/company-representative-gui": "^1.0.0",
+        "spryker-demo/company-representative-widget": "^1.0.0"
     },
     "require-dev": {
         "spryker/code-sniffer": "^0.17.18"
