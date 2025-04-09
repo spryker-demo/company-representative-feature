@@ -4,7 +4,7 @@
     "description": "Company representative [feature]",
     "license": "proprietary",
     "require": {
-        "php": ">=8.0",
+        "php": ">=8.2",
         "spryker-demo/company-representative": "^1.0.0",
         "spryker-demo/company-representative-gui": "^1.0.0",
         "spryker-demo/company-representative-widget": "^1.0.0"
