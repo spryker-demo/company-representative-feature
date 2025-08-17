@@ -3,37 +3,17 @@
     "type": "metapackage",
     "description": "Company representative [feature]",
     "license": "proprietary",
+    "minimum-stability": "dev",
+    "prefer-stable": true,
     "require": {
         "php": ">=8.2",
         "spryker-demo/company-representative": "^1.0.0",
         "spryker-demo/company-representative-gui": "^1.0.0",
         "spryker-demo/company-representative-widget": "^1.0.0"
     },
-    "require-dev": {
-        "spryker/code-sniffer": "^0.17.18"
-    },
-    "autoload": {
-        "psr-4": {
-            "SprykerDemo\\": "src/SprykerDemo/"
-        }
-    },
-    "autoload-dev": {
-        "psr-4": {
-            "SprykerDemoTest\\": "tests/SprykerDemoTest/"
-        }
-    },
-    "minimum-stability": "dev",
-    "prefer-stable": true,
-    "scripts": {
-        "cs-check": "phpcs -p -s --standard=vendor/spryker/code-sniffer/SprykerStrict/ruleset.xml src/",
-        "cs-fix": "phpcbf -p --standard=vendor/spryker/code-sniffer/SprykerStrict/ruleset.xml src/"
-    },
     "extra": {
         "branch-alias": {
-            "dev-master": "1.0.x-dev"
+            "dev-main": "1.0.x-dev"
         }
-    },
-    "config": {
-        "sort-packages": true
     }
 }
